@@ -36,6 +36,11 @@ function ciniki_core_loadCinikiConfig(&$ciniki, $ciniki_root) {
 
     $ciniki['config']['core'] = $ciniki['config']['ciniki.core'];
 
+    //
+    // Setup spot for cache to be stored, used to save repeat database queries
+    //
+    $ciniki['cache'] = [];
+
     return true;
 }
 ?>

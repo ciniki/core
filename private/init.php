@@ -61,6 +61,11 @@ function ciniki_core_init($ciniki_root, $output_format) {
     $ciniki['request']['args'] = array();
 
     //
+    // Initialize the cache
+    //
+    $ciniki['cache'] = [];
+
+    //
     // Initialize the response variables, 
     // default to respond with xml.
     //
